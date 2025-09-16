@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hackathon Stats</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+    body {
+            background-color: #0d0d0d;
+            color: white;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .gradient-text {
+            font-weight: bold;
+        }
+
+        .innovation {
+            background: linear-gradient(90deg, #d46eff, #ff80bf);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .collaboration {
+            background: linear-gradient(90deg, #3399ff, #33ccff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .learning {
+            background: linear-gradient(90deg, #33cc33, #99ff99);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .stat {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        .stat-yellow {
+            color: #ffcc00;
+        }
+
+        .card-custom {
+            background-color: #1a1a1a;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        </style>
+</head>
+
+<body>
+    <div class="container py-5">
+        <div class="row text-center mb-5">
+            <div class="col-md-4">
+                <div class="card-custom">
+                    <h2 class="gradient-text innovation">Innovation</h2>
+                    <p>Push boundaries and create groundbreaking solutions</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-custom">
+                    <h2 class="gradient-text collaboration">Collaboration</h2>
+                    <p>Work with talented developers from around the globe</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-custom">
+                    <h2 class="gradient-text learning">Learning</h2>
+                    <p>Gain valuable experience and expand your skillset</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row text-center">
+            <div class="col-md-3">
+                <div class="card-custom">
+                    <div class="stat learning">700+</div>
+                    <div>Participants</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card-custom">
+                    <div class="stat collaboration">150+</div>
+                    <div>Projects</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card-custom">
+                    <div class="stat innovation">20+</div>
+                    <div>Mentors</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card-custom">
+                    <div class="stat stat-yellow">₹7 Lakh</div>
+                    <div>Prize Pool</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
